@@ -30,3 +30,5 @@ While it should be enough for accessibility to only affect users with disabiliti
 - increasing color contrast for users with impaired color vision makes sites more comfortable to read for all users
 - using correctly coded elements on a page, such as buttons or forms, makes sites behave in a more predictable manner (e.g. form submission on enter, opening links in new tabs)
 - rewriting text copy into simple language makes the site more easily readable for everyone
+- using image alternative text makes it easier to find images through search engines, as well as providing fallback text for slow internet connections that are unable to load the image
+- Using correct landmarks, headings, image alternative text etc. makes search engine optimization better, making your site easy to find through search engines, like search.yahoo.com
