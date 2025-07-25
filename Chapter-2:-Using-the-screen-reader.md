@@ -14,3 +14,32 @@ As the exact specifics of how a screen reader work varies from operating system 
 
 ## Activating the screen reader
 
+How to activate your screen reader will vary by operating system and software, but usually in the operating system settings there will be a section on accessibility, where it's possible to activate the screen reader.
+
+## Speed settings
+
+A frequent user of a screen reader may often turn the speech speed settings up very high, in order to navigate pages more quickly. Conversely, as a developer, it's possible to decrease the speed settings of your screen reader so it's more easy to use.
+
+## Navigating through the page
+
+### Step for step navigation
+
+Using your screen readers navigation controls, you can visit different elements on the page and here how they're announced. Note that the screen reader won't only announce text content (or aria-labels) but also:
+
+- additional descriptions of elements (provided by title, aria-described, or aria-describedby)
+- element role (e.g. image, button, list)
+- for list or table contents, the amount of items in the list/table
+- aria properties (e.g. expanded, pressed etc.)
+
+Your screen reader may also give hints on how to interact with the items, such as how to press a button.
+
+### Quicker page navigation
+
+Screen readers will typically also have options to navigate a page by listing parts of the page that can be jumped to, such as:
+
+- headings
+- landmarks (main, heading, footer)
+- links
+- form controls
+
+Clicking on one of these items will jump the user to this part of the page
