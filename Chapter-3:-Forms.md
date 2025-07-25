@@ -79,6 +79,35 @@ The website [w3.org](https://www.w3.org/WAI/ARIA/apg/patterns/) offers an easy t
 
 Alternatively, [mdn](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles/combobox_role) offers lots of detailed information about element roles, and how they should behave. Here however it's necessary to first find out what role is actually needed in your case.
 
+## 3. Form error
+
+It's not uncommon for forms to simply show invalid user input by adding a red border with no additional information, e.g.
+
+```html
+<label>Name: <input class="error-border"></label>
+```
+
+This is problematic for several reasons:
+
+- users with impaired color vision may not be able to distinguish the invalid input from a non-invalid one
+- user with cognitive disabilities may not be able to understand _what_ the error is
+- screen reader users will have no information indicating the input is invalid
+
+What we instead need is something like this:
+
+```html
+<label>Name:
+  <input
+    class="error-border error-background error-underline"
+    aria-invalid="true"
+    aria-errormessage="name-errormessage"
+  >
+</label>
+<span id="name-errormessage">This name is too long, must be less than 200 characters</span>
+```
+
+This provides multiple visual indicators that the input is in an invalid states, is marked as invalid for the screen reader, and has an associated error message that tells the user what the error is, and/or how the error can be fixed.
+
 ## Additional minor requirements
 
 The above issues are the most crucial issues that need to be taken care of when creating a form, however there are additional accessibilty requirements / nice-to-haves, that while not necessarily completely breaking for a user, ought still to be implemented.
