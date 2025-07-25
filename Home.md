@@ -1,1 +1,0 @@
-# Web accessibility workshop
