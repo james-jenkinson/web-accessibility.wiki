@@ -110,4 +110,7 @@ This provides multiple visual indicators that the input is in an invalid states,
 
 ## Additional minor requirements
 
-The above issues are the most crucial issues that need to be taken care of when creating a form, however there are additional accessibilty requirements / nice-to-haves, that while not necessarily completely breaking for a user, ought still to be implemented.
+The above issues are the most crucial issues that need to be taken care of when creating a form, however there are additional accessibility requirements / nice-to-haves, that while not necessarily completely breaking for a user, ought still to be implemented.
+
+- **Use of `autocomplete` attributes**, these are required by [WCAG 1.3.5](https://www.w3.org/WAI/WCAG21/Understanding/identify-input-purpose), however their usage in some instances is a bit open for debate, such as when using with payment information
+- **Use of `<fieldset>`**, particularly when used together with radio groups, `<fieldset>` + `<legend>` elements help name coherent groups of a form, such as address details, or payment details
