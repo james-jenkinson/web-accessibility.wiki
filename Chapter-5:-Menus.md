@@ -11,3 +11,11 @@ There's a couple of ways of achieving this:
 - using the html `inert` attribute on the elements on the rest of the page while the menu is open
 - using the native `<dialog>` element for the menu in its modal form
 - using javascript to implement a tab trap
+
+## Dropdown menus
+
+These are menus that aren't necessarily blocking the usage of the app while opened. Often they may appear at the top of the page. These should be implemented to support keyboard controls, that they can be navigated with arrow keys.
+
+## Dialogs
+
+Dialogs behave similarly to the hamburger menu, in that they block the usage of the app while open. These should ideally be implemented with the native `<dialog>` element, as it covers a lot of the accessibility requirements.
