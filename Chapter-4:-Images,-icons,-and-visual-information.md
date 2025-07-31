@@ -67,3 +67,34 @@ It does not therefore make sense to describe the image as a picture of an eye. D
 ```html
 <i class="eye-icon" aria-label="Viewed by:"></i>
 ```
+
+### Icons in interactable elements
+
+A common issue is for buttons or links to only use icons to convey their meaning. Often it's then forgotten to give them text equivalent for the screen reader. Here are some examples:
+
+- info button, using an icon of an "i" in a circle
+- login button, using an icon of a door with an arrow
+- close button, using an icon of a cross
+- menu button, using an icon of three horizontal lines (hamburger), or three vertical points (kebab/meatball)
+
+In these examples, as the icon's purpose is serving as the meaning of the `<button>` or `<a>` element, it's better to just not name the icon, leaving it as a generic element, and directly name the interactable element:
+
+```html
+<button aria-label="Login">
+  <i class="icon-arrow-door"></i>
+</button>
+```
+
+Be careful also when nesting img elements in links or buttons that are showing only an icon, that these be explicitly marked as presentational and ideally non-draggable:
+
+```html
+<button aria-label="My account">
+  <img
+    role="presentation"
+    alt=""
+    draggable="false"
+  />
+</button>
+```
+
+We want to use `draggable="false"` as we don't want the user to accidentally drag the image out when they were actually trying to click the button
