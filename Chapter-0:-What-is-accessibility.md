@@ -1,5 +1,3 @@
-# What is accessibility
-
 Accessibility refers to the ability for all users, especially those with some form of disability, to access a service. Specifically in the context of web development, to access a website and use the same functionality that a non-disabled user would be able to.
 
 Accessibility is often shortened to **A11y** (a [numeronym](https://en.wikipedia.org/wiki/Numeronym) of accessibility).

@@ -1,5 +1,3 @@
-# Semantic HTML
-
 Using semantic markup is usually the first tip in enhancing web accessibility, as it is an easy way to improve the accessibility interface of the components on your site.
 
 ## What's the problem with non-semantic HTML

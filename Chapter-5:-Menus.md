@@ -1,5 +1,3 @@
-# Menus
-
 Menus and dialogs are a common feature of modern web design, and a common source of accessibility errors.
 
 ## Hamburger menus

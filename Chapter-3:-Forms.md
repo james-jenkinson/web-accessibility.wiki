@@ -1,5 +1,3 @@
-# Forms
-
 Forms are a very common source of accessibility issues. At the same time, forms often represent some of the most crucial parts of the application that the user has to interact with, performing actions such as logging in, making a purchase, updating settings.
 
 For this reason it's crucial that extra care be paid when creating forms, and it's worth taking time to look at issues with forms in detail.

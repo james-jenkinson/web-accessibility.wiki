@@ -1,5 +1,3 @@
-# Images/icons
-
 While largely a text-based medium, web pages also often include visual information in the form of images, icons or usage of color
 
 These images are often a common source of accessibility concerns, however it's important to recognize that not all images should have text.

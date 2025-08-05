@@ -1,5 +1,3 @@
-# Using the screen reader
-
 Although as mentioned at the top, the screen reader is not the only concern when it comes to accessibility, testing via the screen reader is still a very useful tool when testing your site for accessibility, as it's often likely to catch many accessibility errors.
 
 As well as this, unlike many other tools with which people interact with a website, it's often unintuitive to use for people who have never used a screen reader. At the same time, most operating systems come with a screen reader already bundled and ready to use, so it's possible to test without installing any extra software.
